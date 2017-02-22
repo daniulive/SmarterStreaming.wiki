@@ -1,28 +1,37 @@
-Android publisher/iOS publisher
+<img src="http://218.25.89.108:8080/files/image/SmarterStreaming.png" width="313" alt="SmarterStreaming" />
 
- Audio encoding: AAC;
- Video encoding: H.264;
- Protocol: RTMP;
- Different resolution settings;
- Front and back camera switching;
- Stream adaptive;
- Software/Hardware encoding;
- Low latency and automatic network connection.
- Push audio only;
- Push video only;
- real-time mute/un-mute;
- YUV interface before encoding;
- AAC interface after encoding;
- H.264 interface after encoding;
+SmarterStreaming, which is an excellent cross-platform Live Streaming publisher/playback SDK, based on RTMP/RTSP protocol, developed by daniulive.
 
-windows player/android player/iOS player
- Audio decoding: AAC/G.711;
- Video decoding: H.264;
- Protocol: RTMP/RTSP;
- Support RTSP TCP / UDP mode switch;
- Support buffer settings;
- support for customized layout;
- Multi-mode of audio/video render mechanism;
- Real-time mute/unmute;
- Support software/hardware decoding;
- Perfectly support multi-instance playback(even playback rtmp/rtsp stream at the same time);
+Currently, it has already covered Windows/android/iOS platform with millisecond latency and great scalability.
+
+***For commercial support, please contact 89030985@qq.com.***
+
+**Android publisher/iOS publisher**
+
+- [x] Audio encoding: AAC;
+- [x] Video encoding: H.264;
+- [x] Protocol: RTMP;
+- [x] Different resolution settings;
+- [x] Front and back camera switching;
+- [x] Stream adaptive;
+- [x] Software/Hardware encoding;
+- [x] Low latency and automatic network connection.
+- [x] Push audio only;
+- [x] Push video only;
+- [x] real-time mute/un-mute;
+- [x] YUV interface before encoding;
+- [x] AAC interface after encoding;
+- [x] H.264 interface after encoding;
+
+**windows player/android player/iOS player**
+
+- [x] Audio decoding: AAC/G.711;
+- [x] Video decoding: H.264;
+- [x] Protocol: RTMP/RTSP;
+- [x] Support RTSP TCP / UDP mode switch;
+- [x] Support buffer settings;
+- [x] support for customized layout;
+- [x] Multi-mode of audio/video render mechanism;
+- [x] Real-time mute/unmute;
+- [x] Support software/hardware decoding;
+- [x] Perfectly support multi-instance playback(even playback rtmp/rtsp stream at the same time);
