@@ -1,19 +1,17 @@
-大牛直播Android播放端SDK说明
-
-**1 集成说明**
+## 1 集成说明
 
 * 确保SmartPlayerJni.java放到com.daniulive.smartplayer包名下；
 * Smartavengine.jar加入到工程；
 * libSmartPlayer.so加入到工程:
- > 		static {  
- > 			System.loadLibrary("SmartPlayer");
- > 	}
+> `  		static {  `
+>   			`System.loadLibrary("SmartPlayer");`
+>   	`}`
 
 * 如需集成到自己系统测试，请用大牛直播的app name:
 > strings.xml做以下修改：
 > `<string name="app_name">SmartPlayerSDKDemo</string>`
 
-**2 调用时序**
+## 2 调用时序
 
 1.SmartPlayerInit()，设置上下文信息，返回player句柄；
 
