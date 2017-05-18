@@ -4,6 +4,7 @@
 * 确保SmartPublisherJni.java放到com.daniulive.smartpublisher包名下；
 * Smartavengine.jar加入到工程；
 * libSmartPublisher.so加入到工程:
+
 ` 		static {  `
 
  			`System.loadLibrary("SmartPublisher");`
@@ -65,7 +66,7 @@
 * 28.【第三方编码后数据】SmartPublisherSetAudioSpecificConfig()，第三方音频参数设置接口；
 * 29.【第三方编码后数据】SmartPublisherOnReceivingAACData()，第三方编码后视频数据接口；
 * 30.SmartPublisherStopPublish():停止推流；
->      /* 增加新接口是为了把推送和录像分离, 老的接口依然可用(SmartPublisherStart, 			SmartPublisherStop), 
+>      /* 增加新接口是为了把推送和录像分离, 老的接口依然可用(SmartPublisherStart, SmartPublisherStop), 
 >       * 但是不要老接口和新接口混着用，这样结果是未定义的
 >      	 */
 * 31.【录像和推流分离接口】SmartPublisherStartPublisher，只推流；
