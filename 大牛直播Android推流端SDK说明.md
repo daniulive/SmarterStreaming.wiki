@@ -1,4 +1,4 @@
-Android推流端SDK说明
+大牛直播Android推流端SDK说明
 
 1.1集成说明
 * 确保SmartPublisherJni.java放到com.daniulive.smartpublisher包名下；
@@ -13,7 +13,7 @@ Android推流端SDK说明
 
 1.2调用时序
 
-* 1.SmartPublisherInit()：初始化SDK：
+* **SmartPublisherInit()：初始化SDK：**
 * 参数设置：
 *  ctx：上下文信息；
 *  Audio_opt: 
