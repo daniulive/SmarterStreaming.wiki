@@ -1,5 +1,3 @@
-# 大牛直播iOS推流端SDK说明
-
 ## 1 集成说明
 
 * 相关库：libSmartPublisherSDK.a
