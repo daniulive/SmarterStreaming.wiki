@@ -4,12 +4,9 @@
 * 确保SmartPublisherJni.java放到com.daniulive.smartpublisher包名下；
 * Smartavengine.jar加入到工程；
 * libSmartPublisher.so加入到工程:
-
-` 		static {  `
-
- 			`System.loadLibrary("SmartPublisher");`
-
-  	        `}`
+> 	static {
+>             System.loadLibrary("SmartPublisher");
+>         }
 * 如需集成到自己系统测试，请用大牛直播的app name:
 `strings.xml做以下修改：`
 
