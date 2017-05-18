@@ -12,6 +12,7 @@ Android推流端SDK说明
 `<string name="app_name">SmartPublisherSDKDemo</string>`
 
 1.2调用时序
+
 * 1.SmartPublisherInit()：初始化SDK：
 * 参数设置：
 *  ctx：上下文信息；
@@ -24,13 +25,21 @@ Android推流端SDK说明
 *    1：发布video；
 *    2：对接外部编码后的video数据（H.264）
 *  宽高信息。
+
 * 2.【Event回调】SetSmartPublisherEventCallback()，设置event callback；
+
 * 3.【硬编码】SetSmartPublisherVideoHWEncoder()，检测是否支持硬编码，如果返回0，则支持，否则自动采用软编码；
+
 * 4.【水印】SmartPublisherSetFontWatermark()，设置文字水印；
+
 * 5.【水印】SmartPublisherSetPictureWatermark()，设置图片水印；
+
 * 6.【视频配置】SmartPublisherSetGopInterval，设置推送端GOP间隔，一般建议在帧率的1~3倍，如不设置，用底层计算的默认值；
+
 * 7.【视频配置】SmartPublisherSetSWVideoBitRate,设置software encode video bit-rate，最大码流一般是平均码流的2倍，如不设置，用底层计算的默认值；
+
 * 8.【视频配置】SmartPublisherSetFPS，设置fps，如不设置，用底层计算的默认值;
+
 * 9.【视频配置】SmartPublisherSetSWVideoEncoderProfile，设置软编码模式下的video encoder profile，默认baseline profile;
 * 10.【视频裁剪】SmartPublisherSetClippingMode，设置裁剪模式(仅用于640*480分辨率, 裁剪主要用于移动端宽高适配)，如不设置，默认裁剪模式；
 * 11.【音频配置】SmartPublisherSetAudioCodecType，设置编码类型，默认AAC编码，type设置为2时，启用speex编码（码流更低）；
