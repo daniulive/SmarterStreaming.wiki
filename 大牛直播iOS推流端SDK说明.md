@@ -59,38 +59,70 @@ beautyType:
 2:第三方美颜接口给数据。
 
 4.【视频配置】SmartPublisherSetGopInterval，设置推送端GOP间隔，一般建议在帧率的1~3倍，如不设置，用底层计算的默认值；
+
 5.【视频配置】SmartPublisherSetVideoBitRate,设置software/harderware encode video bit-rate，最大码流一般是平均码流的2倍，如不设置，用底层计算的默认值；
+
 6.【视频配置】SmartPublisherSetFPS，设置fps，如不设置，用底层计算的默认值;
+
 7.【视频裁剪】SmartPublisherSetClippingMode，设置裁剪模式(仅用于640*480分辨率, 裁剪主要用于移动端宽高适配)，如不设置，默认裁剪模式；
+
 8.【视频镜像】SmartPublisherSetMirror，镜像模式: 播放端和推送端本地回显方向显示一致；
-9.【美颜相关】SmartPublisherSetBeautyBrightness，内部美颜时使用，设置美颜效果。
+
+9.【美颜相关】SmartPublisherSetBeautyBrightness，内部美颜时使用，设置美颜效果；
+
 10.【美颜或外部视频】SmartPublisherSetExternalResolution，设置采集分辨率，美颜或外部视频采集时使用；
+
 11.【美颜或外部编码前视频数据对接】可选的第三方video数据接入方式(三选一)，YUV/BGRA/ARGB：
-SmartPublisherSetExternalYuvData，传递YUV数据；
-SmartPublisherSetExternalBGRAData，传递BGRA数据；
-SmartPublisherSetExternalARGBData，传递ARGB数据；
+
+SmartPublisherSetExternalYuvData，传递YUV数据；
+
+SmartPublisherSetExternalBGRAData，传递BGRA数据；
+
+SmartPublisherSetExternalARGBData，传递ARGB数据；
 
 12.【第三方编码后数据】SmartPublisherOnReceivingVideoEncodedData，第三方编码后视频数据接口；
+
 13.【第三方编码后数据】SmartPublisherSetAudioSpecificConfig()，第三方音频参数设置接口；
+
 14.【第三方编码后数据】SmartPublisherOnReceivingAACData()，第三方编码后视频数据接口；
+
 15.【实时静音】SmartPublisherSetMute()，设置实时静音、取消静音；
+
 16.【录像】SmartPublisherSetRecorder, 设置是否边推流边本地存储；
+
 17.【录像】SmartPublisherSetRecorderDirectory, 设置录像存放目录；
+
 18.【录像】SmartPublisherSetRecorderFileMaxSize, 设置每个录像文件的大小 (5~500M), 默认200M；
+
 19.SmartPublisherSetRtmpPublishingType，设置rtmp publisher类型，0：live，1：record。
+
 20.SmartPublisherSetVideoPreview，设置video preview，此接口仅当用daniulive采集视频数据时设置，若视频来自外部美颜（DN_BEAUTY_ADDITIONAL_BEAUTY）或外部第三方数据，无需调用；
+
 21.SmartPublisherStartCapture，设置分辨率，开始采集音视频数据；
+
 22.SmartPublisherSwitchCamera，前后摄像头切换，此接口仅当用daniulive采集视频数据时设置；
+
 23.SmartPublisherStartPublish，开始推流；
+
 24.SmartPublisherStopPublish，停止推流；
-    /* 增加新接口是为了把推送和录像分离, 老的接口依然可用				*(SmartPublisherStartPublish, 	SmartPublisherStopPublish), 
-     * 但是不要老接口和新接口混着用，这样结果是未定义的
-    	 */
+
+>     /* 增加新接口是为了把推送和录像分离, 老的接口依然可用
+>       *(SmartPublisherStartPublish, 	SmartPublisherStopPublish), 
+>      * 但是不要老接口和新接口混着用，这样结果是未定义的
+>     	 */
+
 25.【录像和推流分离接口】SmartPublisherStartPublisher，只推流；
+
 26.【录像和推流分离接口】SmartPublisherStopPublisher，关闭推流；
+
 27.【录像和推流分离接口】SmartPublisherStartRecorder，只录像；
+
 28.【录像和推流分离接口】SmartPublisherStopRecorder，停止录像。
+
 29.SmartPublisherStopCaputure，停止采集音视频数据；
+
 30.SmartPublisherUnInit，unInit推流SDK；
+
 31.SmartPublisherGetSDKVersionID，获取当前SDK版本;
+
 32.handleSmartPublisherEvent: Event callback处理。
