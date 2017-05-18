@@ -1,5 +1,3 @@
-# 大牛直播iOS播放端SDK说明
-
 ## 1 集成说明
 
 * 相关库：libSmartPlayerSDK.a
@@ -25,7 +23,7 @@
 
 > `<string>SmartiOSPlayer</string>`
 
-2 调用时序
+## 2 调用时序
 
 1.SmartPlayerInitPlayer，初始化，创建player实例；
 
