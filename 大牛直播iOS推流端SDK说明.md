@@ -21,9 +21,12 @@
    * UIKit.framework
    * VideoToolBox.framework
 * 如需集成到自己系统测试，请用大牛直播的app name:
+
 > Info.plist-->右键Open As-->Source Code
 > 添加或者编辑
+
 `> <key>CFBundleName</key>	`
+
 `> <string>SmartiOSPublisher</string>`
 
 ## 2 调用时序
