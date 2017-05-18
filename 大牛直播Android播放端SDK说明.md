@@ -11,7 +11,7 @@
 
 * 如需集成到自己系统测试，请用大牛直播的app name:
 > strings.xml做以下修改：
-> <string name="app_name">SmartPlayerSDKDemo</string>
+> `<string name="app_name">SmartPlayerSDKDemo</string>`
 
 **2 调用时序**
 
