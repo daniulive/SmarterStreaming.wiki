@@ -8,9 +8,8 @@
 >             System.loadLibrary("SmartPublisher");
 >         }
 * 如需集成到自己系统测试，请用大牛直播的app name:
-`strings.xml做以下修改：`
-
-`<string name="app_name">SmartPublisherSDKDemo</string>`
+> strings.xml做以下修改:
+> <string name="app_name">SmartPublisherSDKDemo</string>
 
 1.2调用时序
 
