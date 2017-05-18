@@ -25,9 +25,9 @@
 > Info.plist-->右键Open As-->Source Code
 > 添加或者编辑
 
-`> <key>CFBundleName</key>	`
+> `<key>CFBundleName</key>	`
 
-`> <string>SmartiOSPublisher</string>`
+> `<string>SmartiOSPublisher</string>`
 
 ## 2 调用时序
 
