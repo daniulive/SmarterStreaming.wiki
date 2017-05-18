@@ -5,9 +5,7 @@
 * libSmartPlayer.so加入到工程:
 
 > `  		static {  `
-
 >   			`System.loadLibrary("SmartPlayer");`
-
 >   	`}`
 
 * 如需集成到自己系统测试，请用大牛直播的app name:
