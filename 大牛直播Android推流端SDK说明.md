@@ -5,26 +5,29 @@
 * Smartavengine.jar加入到工程；
 * libSmartPublisher.so加入到工程:
 ` 		static {  `
+
  			`System.loadLibrary("SmartPublisher");`
+
   	        `}`
 * 如需集成到自己系统测试，请用大牛直播的app name:
 `strings.xml做以下修改：`
+
 `<string name="app_name">SmartPublisherSDKDemo</string>`
 
 1.2调用时序
 
-* **SmartPublisherInit()：初始化SDK：**
-* 参数设置：
-*  ctx：上下文信息；
-*  Audio_opt: 
-*    0：不发布audio；
-*    1：发布audio；
-*    2：对接外部编码后的audio数据（AAC）
-*  video_opt:
-*    0：不发布video；
-*    1：发布video；
-*    2：对接外部编码后的video数据（H.264）
-*  宽高信息。
+* 1. SmartPublisherInit()：初始化SDK：
+   * 参数设置：
+   *  ctx：上下文信息；
+   *  Audio_opt: 
+   *    0：不发布audio；
+   *    1：发布audio；
+   *    2：对接外部编码后的audio数据（AAC）
+   *  video_opt:
+   *    0：不发布video；
+   *    1：发布video；
+   *    2：对接外部编码后的video数据（H.264）
+   *  宽高信息。
 
 * 2.【Event回调】SetSmartPublisherEventCallback()，设置event callback；
 
@@ -62,9 +65,9 @@
 * 28.【第三方编码后数据】SmartPublisherSetAudioSpecificConfig()，第三方音频参数设置接口；
 * 29.【第三方编码后数据】SmartPublisherOnReceivingAACData()，第三方编码后视频数据接口；
 * 30.SmartPublisherStopPublish():停止推流；
-*     /* 增加新接口是为了把推送和录像分离, 老的接口依然可用(SmartPublisherStart, 			SmartPublisherStop), 
-*      * 但是不要老接口和新接口混着用，这样结果是未定义的
-*     	 */
+>      /* 增加新接口是为了把推送和录像分离, 老的接口依然可用(SmartPublisherStart, 			SmartPublisherStop), 
+>       * 但是不要老接口和新接口混着用，这样结果是未定义的
+>      	 */
 * 31.【录像和推流分离接口】SmartPublisherStartPublisher，只推流；
 * 32.【录像和推流分离接口】SmartPublisherStopPublisher，关闭推流；
 * 33.【录像和推流分离接口】SmartPublisherStartRecorder，只录像；
