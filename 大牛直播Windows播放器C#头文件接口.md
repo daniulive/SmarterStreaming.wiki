@@ -4,7 +4,7 @@ using System.Runtime.InteropServices;
 namespace NT
 {
     public class NTSmartPlayerSDK
-    {
+    {``
 		/* 
          * Init
          * 
