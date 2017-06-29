@@ -1,10 +1,20 @@
-`using System;
+/*
+ * smart_player_sdk.cs
+ * smart_player_sdk
+ * 
+ * Github: https://github.com/daniulive/SmarterStreaming
+ * 
+ * Created by DaniuLive on 2017/04/19.
+ * Copyright © 2014~2017 DaniuLive. All rights reserved.
+ */
+
+using System;
 using System.Runtime.InteropServices;
 
 namespace NT
 {
     public class NTSmartPlayerSDK
-    {``
+    {
 		/* 
          * Init
          * 
@@ -111,4 +121,4 @@ namespace NT
 		[DllImport(@"SmartPlayerSDK.dll")]
         public static extern UInt32 NT_SP_SetFastStartup(IntPtr handle, Int32 isFastStartup);
 	}
-}`
+}
