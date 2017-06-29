@@ -1,30 +1,20 @@
-`/*
-` * smart_player_sdk.cs
-` * smart_player_sdk
-` * 
-` * Github: https://github.com/daniulive/SmarterStreaming
-` * 
-` * Created by DaniuLive on 2017/04/19.
-` * Copyright © 2014~2017 DaniuLive. All rights reserved.
-` */
-`
 `using System;
-`using System.Runtime.InteropServices;
-`
-`namespace NT
-`{
-`    public class NTSmartPlayerSDK
-`    {
-`		/* 
-`         * Init
-`         * 
-`         * flag目前传0，后面扩展用
-`         * pReserve传NULL,扩展用
-`         * 
-`         * 成功返回 NT_ERC_OK
-`		 */
-`        [DllImport(@"SmartPlayerSDK.dll")]
-`        public static extern UInt32 NT_SP_Init(UInt32 flag, IntPtr pReserve);
+using System.Runtime.InteropServices;
+
+namespace NT
+{
+    public class NTSmartPlayerSDK
+    {
+		/* 
+         * Init
+         * 
+         * flag目前传0，后面扩展用
+         * pReserve传NULL,扩展用
+         * 
+         * 成功返回 NT_ERC_OK
+		 */
+        [DllImport(@"SmartPlayerSDK.dll")]
+        public static extern UInt32 NT_SP_Init(UInt32 flag, IntPtr pReserve);
 		
 		/*
          * Uninit
