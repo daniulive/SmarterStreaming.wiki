@@ -11,3 +11,5 @@
 1. [前后摄像头切换] 推流过程中，可点击前后摄像头切换图标，前后采集源；
 1. [推流] 点击后，推送数据到流媒体服务器，如需停止，点击“停止”；
 1. [返回] 未推流状态，返回上层设置页面。
+
+更多资料，请参见 [https://github.com/daniulive/SmarterStreaming](https://github.com/daniulive/SmarterStreaming)
