@@ -10,3 +10,5 @@
 1. [输入推流URL] 可自定义推送url，如不输入，默认自动生成url，推送到daniulive服务器；
 1. [开始推流] 点击后，推送数据到流媒体服务器，如需停止，点击“停止推流”；
 1. [前后摄像头切换] 推流过程中，可点击前后摄像头切换图标，前后采集源。
+
+更多资料，请参见 [https://github.com/daniulive/SmarterStreaming](https://github.com/daniulive/SmarterStreaming)
