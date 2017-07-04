@@ -1,5 +1,7 @@
 以Windows与android端连麦为例(Windows端作为主播端/指挥中心)：
 
+[Windows demo] [Windows推送、播放、合成、导播、连麦Demo本地下载](http://218.25.89.108:8080/files/daniulive/windows-推送-播放版-2017-07-04.zip)
+
 **Windows端**
 
 1. 打开"SmartMixStreamDemo.exe";
