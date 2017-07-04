@@ -1,0 +1,9 @@
+[点击下载](http://218.25.89.108:8080/files/daniulive/windows-推送-播放版-2017-06-27.zip)
+
+1. 打开SmartPlayer.exe；
+* 根据提示，在RTMP/RTSP播放地址处，输入需要播放的url，如“rtmp://live.hkstv.hk.lxdns.com/live/hks”；
+* 在播放之前，可以设置缓冲时间（单位：毫秒），支持0~10000ms设置；
+* 如果播放rtsp url，可以设置使用TCP/UDP播放；
+* 播放过程中，可选择实时静音/取消静音。
+
+更多资料，请参见 [https://github.com/daniulive/SmarterStreaming](https://github.com/daniulive/SmarterStreaming)
