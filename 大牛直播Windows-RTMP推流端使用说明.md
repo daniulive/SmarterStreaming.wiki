@@ -48,3 +48,5 @@
 1. [录像] 设置录像目录；
 1. [录像] 设置录像文件前缀、录像文件大小，录像文件增加日期、时间；
 1. [录像] 点击“录像”或“停止录像”；
+
+更多资料，请参见 [https://github.com/daniulive/SmarterStreaming](https://github.com/daniulive/SmarterStreaming)
