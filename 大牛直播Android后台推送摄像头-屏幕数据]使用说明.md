@@ -9,3 +9,5 @@
 1. [软硬编码切换] 默认软编码，如需硬编码，请点击此按钮选择；
 1. [推屏权限检测] 由于android屏幕采集需要android 5.0以上版本，如推送屏幕数据，需要先检测推屏权限，如检测通过，才可以推流；
 1. [开始推流] 推送数据到server端， 点击“开始推流”后，可切换到后台，采集屏幕或者摄像头数据，如需停止推送，点级"停止推送"按钮就可，NOTE: 开始推送后，后台会进入一直推流状态，测试结束后，记得点击“停止推送”。
+
+更多资料，请参见 [https://github.com/daniulive/SmarterStreaming](https://github.com/daniulive/SmarterStreaming)
