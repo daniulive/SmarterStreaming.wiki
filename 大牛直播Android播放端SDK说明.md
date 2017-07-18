@@ -32,8 +32,12 @@
 
 9.SmartPlayerSetOrientation()，设置横屏竖屏；
 
-10.SmartPlayerStartPlayback()，开始播放；
+10.SmartPlayerSaveImageFlag，设置是否启用快照；
 
-11.SmartPlayerSwitchPlaybackUrl，快速切换播放url，快速切换时，只换播放source部分，适用于不同数据流之间，快速切换；
+11.SmartPlayerSaveCurImage，播放过程中，根据设置路径和文件名，实时快照；
 
-12.SmartPlayerClose(), 关闭播放器实例。
+12.SmartPlayerStartPlayback()，开始播放；
+
+13.SmartPlayerSwitchPlaybackUrl，快速切换播放url，快速切换时，只换播放source部分，适用于不同数据流之间，快速切换；
+
+14.SmartPlayerClose(), 关闭播放器实例。
