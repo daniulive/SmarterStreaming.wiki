@@ -7,5 +7,6 @@
 * [静音功能] 无论播放rtmp还是rtsp，播放过程中，可以实时静音/取消静音；
 * [url快速切换] 如在工程设置多个url，可快速切换不同url；
 * [软解码/硬解码]播放页面，默认会显示“当前软解码”，如需用硬解码，请点击此按钮，页面会显示“当前硬解码”，点击开始播放，会以页面当前显示的软解或硬解运行。
+* [快照] **播放过程中，点击“快照”按钮，即可完成快照保存**。
 
 更多资料，请参见 [https://github.com/daniulive/SmarterStreaming](https://github.com/daniulive/SmarterStreaming)
