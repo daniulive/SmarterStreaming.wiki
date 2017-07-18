@@ -1,4 +1,4 @@
-[点击下载](http://218.25.89.108:8080/files/daniulive/windows-推送-播放版-2017-06-27.zip)
+[点击下载](http://218.25.89.108:8080/files/daniulive/windows-推送-播放版-2017-07-13.zip)
 
 1. 打开SmartPlayer.exe；
 * 根据提示，在RTMP/RTSP播放地址处，输入需要播放的url，如“rtmp://live.hkstv.hk.lxdns.com/live/hks”；
