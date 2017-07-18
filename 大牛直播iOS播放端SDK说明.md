@@ -23,6 +23,12 @@
 
 > `<string>SmartiOSPlayer</string>`
 
+* 快照添加到“照片”权限:
+> Info.plist-->右键Open As-->Source Code
+* 添加
+> `     <key>NSPhotoLibraryUsageDescription</key>`
+> `     <string>1</string>`
+
 ## 2 调用时序
 
 1.SmartPlayerInitPlayer，初始化，创建player实例；
