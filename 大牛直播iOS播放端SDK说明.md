@@ -45,14 +45,18 @@
 
 10.SmartPlayerSwitchPlaybackUrl，快速切换播放url，快速切换时，只换播放source部分，适用于不同数据流之间，快速切换；
 
-11.SmartPlayerStart，开始播放；
+11.SmartPlayerSaveImageFlag，设置是否启用快照；
 
-12.SmartPlayerSetMute，设置播放过程中，实时静音/去掉静音；
+12.SmartPlayerSaveCurImage，播放过程中，根据设置路径和文件名，实时快照；
 
-13.SmartPlayerStop，停止播放；
+13.SmartPlayerStart，开始播放；
 
-14.SmartPlayerUnInitPlayer，销毁播放实例；
+14.SmartPlayerSetMute，设置播放过程中，实时静音/去掉静音；
 
-15.SmartPlayerGetSDKVersionID，获取当前SDK版本；
+15.SmartPlayerStop，停止播放；
 
-16.handleSmartPlayerEvent，Event callback处理。
+16.SmartPlayerUnInitPlayer，销毁播放实例；
+
+17.SmartPlayerGetSDKVersionID，获取当前SDK版本；
+
+18.handleSmartPlayerEvent，Event callback处理。
