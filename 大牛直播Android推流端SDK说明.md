@@ -64,34 +64,38 @@
 
 20.【录像】SmartPublisherSetRecorderFileMaxSize()，设置每个录像文件的大小，比如100M，超过这个大小后，会自动生成下一个录像文件；
 
-21.SetRtmpPublishingType(), 设置rtmp publisher类型，0：live，1：record。
+21.【快照】SmartPublisherSaveImageFlag，设置是否启用快照；
 
-22.SmartPublisherStartPublish()，开始推流；
+22.【快照】SmartPublisherSaveCurImage，推送或录像过程中，根据设置路径和文件名，实时快照；
 
-23.SmartPublisherOnCaptureVideoData()，传递实时采集的video数据；
+23.SetRtmpPublishingType(), 设置rtmp publisher类型，0：live，1：record。
 
-24.【第三方编码前数据】SmartPublisherOnCaptureVideoI420Data()，第三方YUV（I420）接口；
+24.SmartPublisherStartPublish()，开始推流；
 
-25.【第三方编码前数据】SmartPublisherOnCaptureVideoRGBAData()，第三方RGBA接口；
+25.SmartPublisherOnCaptureVideoData()，传递实时采集的video数据；
 
-26.【第三方编码前数据】SmartPublisherOnCaptureVideoABGRFlipVerticalData(), 设置ABGR flip vertical(垂直翻转) data；
+26.【第三方编码前数据】SmartPublisherOnCaptureVideoI420Data()，第三方YUV（I420）接口；
 
-27.【第三方编码后数据】SmartPublisherOnReceivingVideoEncodedData()，第三方编码后视频数据接口；
+27.【第三方编码前数据】SmartPublisherOnCaptureVideoRGBAData()，第三方RGBA接口；
 
-28.【第三方编码后数据】SmartPublisherSetAudioSpecificConfig()，第三方音频参数设置接口；
+28.【第三方编码前数据】SmartPublisherOnCaptureVideoABGRFlipVerticalData(), 设置ABGR flip vertical(垂直翻转) data；
 
-29.【第三方编码后数据】SmartPublisherOnReceivingAACData()，第三方编码后视频数据接口；
+29.【第三方编码后数据】SmartPublisherOnReceivingVideoEncodedData()，第三方编码后视频数据接口；
 
-30.SmartPublisherStopPublish():停止推流；
+30.【第三方编码后数据】SmartPublisherSetAudioSpecificConfig()，第三方音频参数设置接口；
+
+31.【第三方编码后数据】SmartPublisherOnReceivingAACData()，第三方编码后视频数据接口；
+
+32.SmartPublisherStopPublish():停止推流；
 
 >      /* 增加新接口是为了把推送和录像分离, 老的接口依然可用(SmartPublisherStart, SmartPublisherStop), 
 >       * 但是不要老接口和新接口混着用，这样结果是未定义的
 >      	 */
 
-31.【录像和推流分离接口】SmartPublisherStartPublisher，只推流；
+33.【录像和推流分离接口】SmartPublisherStartPublisher，只推流；
 
-32.【录像和推流分离接口】SmartPublisherStopPublisher，关闭推流；
+34.【录像和推流分离接口】SmartPublisherStopPublisher，关闭推流；
 
-33.【录像和推流分离接口】SmartPublisherStartRecorder，只录像；
+35.【录像和推流分离接口】SmartPublisherStartRecorder，只录像；
 
-34.【录像和推流分离接口】SmartPublisherStopRecorder，停止录像。
+36.【录像和推流分离接口】SmartPublisherStopRecorder，停止录像。
