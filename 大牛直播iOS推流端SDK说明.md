@@ -95,35 +95,39 @@ SmartPublisherSetExternalARGBData，传递ARGB数据；
 
 18.【录像】SmartPublisherSetRecorderFileMaxSize, 设置每个录像文件的大小 (5~500M), 默认200M；
 
-19.SmartPublisherSetRtmpPublishingType，设置rtmp publisher类型，0：live，1：record。
+19.【快照】SmartPublisherSaveImageFlag，设置是否启用快照；
 
-20.SmartPublisherSetVideoPreview，设置video preview，此接口仅当用daniulive采集视频数据时设置，若视频来自外部美颜（DN_BEAUTY_ADDITIONAL_BEAUTY）或外部第三方数据，无需调用；
+20.【快照】SmartPublisherSaveCurImage，推送或录像过程中，根据设置路径和文件名，实时快照；
 
-21.SmartPublisherStartCapture，设置分辨率，开始采集音视频数据；
+21.SmartPublisherSetRtmpPublishingType，设置rtmp publisher类型，0：live，1：record。
 
-22.SmartPublisherSwitchCamera，前后摄像头切换，此接口仅当用daniulive采集视频数据时设置；
+22.SmartPublisherSetVideoPreview，设置video preview，此接口仅当用daniulive采集视频数据时设置，若视频来自外部美颜（DN_BEAUTY_ADDITIONAL_BEAUTY）或外部第三方数据，无需调用；
 
-23.SmartPublisherStartPublish，开始推流；
+23.SmartPublisherStartCapture，设置分辨率，开始采集音视频数据；
 
-24.SmartPublisherStopPublish，停止推流；
+24.SmartPublisherSwitchCamera，前后摄像头切换，此接口仅当用daniulive采集视频数据时设置；
+
+25.SmartPublisherStartPublish，开始推流；
+
+26.SmartPublisherStopPublish，停止推流；
 
 >     /* 增加新接口是为了把推送和录像分离, 老的接口依然可用
 >       *(SmartPublisherStartPublish, 	SmartPublisherStopPublish), 
 >      * 但是不要老接口和新接口混着用，这样结果是未定义的
 >     	 */
 
-25.【录像和推流分离接口】SmartPublisherStartPublisher，只推流；
+27.【录像和推流分离接口】SmartPublisherStartPublisher，只推流；
 
-26.【录像和推流分离接口】SmartPublisherStopPublisher，关闭推流；
+28.【录像和推流分离接口】SmartPublisherStopPublisher，关闭推流；
 
-27.【录像和推流分离接口】SmartPublisherStartRecorder，只录像；
+28.【录像和推流分离接口】SmartPublisherStartRecorder，只录像；
 
-28.【录像和推流分离接口】SmartPublisherStopRecorder，停止录像。
+30.【录像和推流分离接口】SmartPublisherStopRecorder，停止录像。
 
-29.SmartPublisherStopCaputure，停止采集音视频数据；
+31.SmartPublisherStopCaputure，停止采集音视频数据；
 
-30.SmartPublisherUnInit，unInit推流SDK；
+32.SmartPublisherUnInit，unInit推流SDK；
 
-31.SmartPublisherGetSDKVersionID，获取当前SDK版本;
+33.SmartPublisherGetSDKVersionID，获取当前SDK版本;
 
-32.handleSmartPublisherEvent: Event callback处理。
+34.handleSmartPublisherEvent: Event callback处理。
