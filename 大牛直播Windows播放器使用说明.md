@@ -5,6 +5,6 @@
 * 在播放之前，可以设置缓冲时间（单位：毫秒），支持0~10000ms设置；
 * 如果播放rtsp url，可以设置使用TCP/UDP播放；
 * 播放过程中，可选择实时静音/取消静音。
-* [快照] **点击“设置截图路径”，推送或录像过程中，点击“截图”按钮，即可完成快照保存**。
+* [快照] **点击“设置截图路径”，播放过程中，点击“截图”按钮，即可完成快照保存**。
 
 更多资料，请参见 [https://github.com/daniulive/SmarterStreaming](https://github.com/daniulive/SmarterStreaming)
