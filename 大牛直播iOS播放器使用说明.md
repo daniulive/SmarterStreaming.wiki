@@ -6,6 +6,7 @@
 1. [rtsp播放] rtsp模式下，支持TCP/UDP模式切换；
 1. [静音功能] 无论播放rtmp还是rtsp，播放过程中，可以实时静音/取消静音；
 1. [url快速切换] 如在工程设置多个url，可快速切换不同url；
+1. [快照] **播放过程中，点击“快照”按钮，即可完成快照保存**；
 1. [返回] 播放另外一个url，点击返回按钮，到上级页面。
 
 更多资料，请参见 [https://github.com/daniulive/SmarterStreaming](https://github.com/daniulive/SmarterStreaming)
