@@ -1,6 +1,6 @@
 **2017-09-25 release note:**
 
-1.[Windows播放端] sdk增加吐编码过的音视频数据接口.  …
+1.[Windows播放端] sdk增加吐编码过的音视频数据接口.
 
 2.[Windows推送端] sdk增加推送H264数据接口.
 
