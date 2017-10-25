@@ -1,3 +1,14 @@
+**2017-10-25 release note:**
+
+1.[Windows播放端]SDK增加下载速度上报接口.
+2.[Windows播放端]SDK增加获取下载速度接口.
+3.[Windows播放端]SDK增加buffer开始，停止，进度通知.
+4.[Windows播放端]SDK增加吐PCM数据接口.
+5.[Windows播放端]SDK增加和服务器链接状态上报接口.
+6.[Windows播放端]SDK支持64位.
+7.[Windows推送端]SDK支持64位.
+8. 更新ppt产品介绍.
+
 **2017-09-25 release note:**
 
 1.[Windows播放端] sdk增加吐编码过的音视频数据接口.
