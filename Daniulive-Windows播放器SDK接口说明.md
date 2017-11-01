@@ -1,20 +1,36 @@
-``> 2.3 接口调用时序
-> 2.3.1 初始化
-> NT_SP_Init
-> 2.3.2 Open
-> NT_SP_Open
-> 2.3.3 设置回调事件
-> ①　NT_SP_SetEventCallBack：用于回调网络链接状态、buffer状态(开始、buffer比例、结束)、实时带宽等
-> ②　NT_SP_SetVideoSizeCallBack：设置视频分辨率回调
-> ③　NT_SP_SetVideoFrameCallBack：设置YUV/RGB32数据回调
-> ④　NT_SP_SetRenderVideoFrameTimestampCallBack：设置绘制视频帧时，视频帧时间戳回调
-> ⑤　NT_SP_SetAudioPCMFrameCallBack：设置音频PCM帧回调, 吐PCM数据出来，目前每帧大小是10ms.
-> 2.3.4 设置需要播放的url
-> NT_SP_SetURL：支持rtsp/rtmp
-> 2.3.5 查看是不是支持D3DRender
-> 设置绘制窗口句柄(可选接口)
-> ①　NT_SP_IsSupportD3DRender
-> ②　NT_SP_SetRenderWindow
+2.3 接口调用时序
+
+2.3.1 初始化
+
+NT_SP_Init
+
+2.3.2 Open
+
+NT_SP_Open
+
+2.3.3 设置回调事件
+
+①　NT_SP_SetEventCallBack：用于回调网络链接状态、buffer状态(开始、buffer比例、结束)、实时带宽等
+
+②　NT_SP_SetVideoSizeCallBack：设置视频分辨率回调
+
+③　NT_SP_SetVideoFrameCallBack：设置YUV/RGB32数据回调
+
+④　NT_SP_SetRenderVideoFrameTimestampCallBack：设置绘制视频帧时，视频帧时间戳回调
+
+⑤　NT_SP_SetAudioPCMFrameCallBack：设置音频PCM帧回调, 吐PCM数据出来，目前每帧大小是10ms.
+
+2.3.4 设置需要播放的url
+
+NT_SP_SetURL：支持rtsp/rtmp
+
+2.3.5 查看是不是支持D3DRender
+
+设置绘制窗口句柄(可选接口)
+
+①　NT_SP_IsSupportD3DRender
+
+②　NT_SP_SetRenderWindow
 > ③　NT_SP_GDIDrawRGB32：使用GDI绘制RGB32数据
 > 2.3.6 设置是否在回调给上层PCM数据的时候，同时播放声音
 > NT_SP_SetIsOutputAudioDevice：设置是否播放出声音，这个和静音接口是有区别的，这个接口的主要目的是为了用户设置了外部PCM回调接口后，又不想让SDK播放出声音时使用。
