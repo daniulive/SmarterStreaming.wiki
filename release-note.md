@@ -1,3 +1,13 @@
+**2017-11-10 release note:**
+
+1. windows/android/iOS Player SDK增加"超低延迟"模式，适用于类似直播娃娃机等相关场景.
+
+2. iOS Player增加buffer状态显示和实时带宽占用接口.
+
+3. iOS Player增加回调YUV数据接口.
+
+4. android/iOS推送和播放器整体优化.
+
 **2017-10-25 release note:**
 
 1.[Windows播放端]SDK增加下载速度上报接口.
