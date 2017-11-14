@@ -6,13 +6,13 @@ Currently, it has already covered Windows/android/iOS platform with millisecond 
 
 ***For commercial support, please contact 89030985@qq.com.***
 
-**Android publisher/iOS publisher**
+**Windows publisher/Android publisher/iOS publisher**
 
 - [x] Audio encoding: AAC;
 - [x] Video encoding: H.264;
 - [x] Protocol: RTMP;
 - [x] Different resolution settings;
-- [x] Front and back camera switching;
+- [x] Front and back camera switching(available in android/iOS);
 - [x] Stream adaptive;
 - [x] Software/Hardware encoding;
 - [x] Low latency and automatic network connection.
