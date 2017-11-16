@@ -1,3 +1,11 @@
+**2017-11-16 release note**
+
+1. [windows平台] 发布Windows C#多路流媒体转发模块SDK Demo，[点击本地下载](http://218.25.89.108:8080/files/daniulive/windows/WIN-%E8%BD%AC%E5%8F%91SDK-C%23-demo-2017-11-16.zip)
+
+2. android Player增加buffer状态显示和实时带宽占用接口.
+
+3. iOS推送和播放端整体优化.
+
 **2017-11-10 release note:**
 
 1. windows/android/iOS Player SDK增加"超低延迟"模式，适用于类似直播娃娃机等相关场景.
