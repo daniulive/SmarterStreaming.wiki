@@ -1,3 +1,7 @@
+**2017-11-20 release note**
+
+1. 更新android studio demo工程，[点击本地下载](http://218.25.89.108:8080/files/daniulive/Daniulive-AndroidStudio-SDK-2017-11-20.zip)
+
 **2017-11-16 release note**
 
 1. [windows平台] 发布Windows C#多路流媒体转发模块SDK Demo，[点击本地下载](http://218.25.89.108:8080/files/daniulive/windows/WIN-%E8%BD%AC%E5%8F%91SDK-C%23-demo-2017-11-16.zip)
