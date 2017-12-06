@@ -1,4 +1,9 @@
-专注、极致，以匠人之心，做业内最专业的跨平台直播SDK.
-Smarter than smarter.
+专注、极致、智慧，以匠人之心，致力于业内**真正靠谱**的跨平台低延迟直播SDK.
+
+**Smarter than “Smartest”...**
+
+**Faster than “Fastest”...**
+
+**Stabler than “Stablest”...**
 
 --by Daniulive.
