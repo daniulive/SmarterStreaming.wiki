@@ -2,15 +2,14 @@
 
 1.iOS播放SDK增加旋转接口.
 
-对应接口：
-`/**
- * 设置顺时针旋转, 注意除了0度之外， 其他角度都会额外消耗性能
- *
- * @param degress： 当前支持 0度，90度, 180度, 270度 旋转
- *
- * @return {0} if successful
- */
-- (NSInteger)SmartPlayerSetRotation:(NSInteger)degress;`
+> /**
+>  * 设置顺时针旋转, 注意除了0度之外， 其他角度都会额外消耗性能
+> *
+> * @param degress： 当前支持 0度，90度, 180度, 270度 旋转
+> *
+> * @return {0} if successful
+> */
+> - (NSInteger)SmartPlayerSetRotation:(NSInteger)degress;
 
 2.iOS播放推送SDK整体优化，[点击本地下载](http://218.25.89.108:8080/files/daniulive/Daniulive-iOS-SDK-2017-12-22.zip)
 
