@@ -8,6 +8,7 @@
 
 2. [windows转发端]支持本地flv文件转发，亦可支持指定位置转发。
 
+
 **视沃科技(大牛直播SDK)2018-02-01新功能抢先体验版：**
 
 1.[android]提供V2接口，支持播放端录像。
@@ -39,7 +40,7 @@ b) 可以只录像，随时播放，随时转发；
 
 c) 可以只转发，随时播放，随时录像。
 
-**2017-12-22 release note**
+**视沃科技(大牛直播SDK)2017-12-22 release note**
 
 1.iOS播放SDK增加旋转接口.
 
@@ -58,7 +59,7 @@ c) 可以只转发，随时播放，随时录像。
 
 1. 更新android studio demo工程，[点击本地下载](http://218.25.89.108:8080/files/daniulive/Daniulive-AndroidStudio-SDK-2017-11-20.zip)
 
-**2017-11-16 release note**
+**视沃科技(大牛直播SDK)2017-11-16 release note**
 
 1. [windows平台] 发布Windows C#多路流媒体转发模块SDK Demo，[点击本地下载](http://218.25.89.108:8080/files/daniulive/windows/WIN-%E8%BD%AC%E5%8F%91SDK-C%23-demo-2017-11-16.zip)
 
@@ -76,7 +77,7 @@ c) 可以只转发，随时播放，随时录像。
 
 4. android/iOS推送和播放器整体优化.
 
-**2017-10-25 release note:**
+**视沃科技(大牛直播SDK)2017-10-25 release note:**
 
 1.[Windows播放端]SDK增加下载速度上报接口.
 
@@ -94,7 +95,7 @@ c) 可以只转发，随时播放，随时录像。
 
 8.[文档]更新ppt产品介绍.
 
-**2017-09-25 release note:**
+**视沃科技(大牛直播SDK)2017-09-25 release note:**
 
 1.[Windows播放端] sdk增加吐编码过的音视频数据接口.
 
