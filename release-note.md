@@ -4,7 +4,7 @@
 
 2.[windows转发端]支持转发过程中，拉取的rtsp/rtmp或本地flv文件实时内容切换；
 
-3. Android全面升级V2接口(Android studio工程)，并优化后台推屏幕/摄像头Demo。
+3.[Android推送|播放端]Android全面升级V2接口(Android studio工程)，并优化后台推屏幕/摄像头Demo。
 
 **视沃科技(大牛直播SDK)2018-02-28 release note**
 
