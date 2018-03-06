@@ -1,7 +1,9 @@
 **视沃科技(大牛直播SDK)2018-03-05 release note**
 
 1.[windows播放端]支持播放过程中，rtsp/rtmp或本地flv文件实时切换；
+
 2.[windows转发端]支持转发过程中，拉取的rtsp/rtmp或本地flv文件实时内容切换；
+
 3. Android全面升级V2接口(Android studio工程)，并优化后台推屏幕/摄像头Demo。
 
 **视沃科技(大牛直播SDK)2018-02-28 release note**
