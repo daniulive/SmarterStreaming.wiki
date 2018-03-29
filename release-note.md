@@ -1,3 +1,22 @@
+**视沃科技(大牛直播SDK)2018-03-29 release note**
+
+1.IOS播放SDK增加录像接口；
+
+2.IOS播放SDK增加吐H264/AAC/PCMU/PCMA/SPEEX接口；
+
+3.IOS推送SDK增强推送H264接口；
+
+4.IOS推送SDK增加推送AAC/PCMU/PCMA/SPEEX接口；
+
+5.IOS推送SDK支持推屏；
+
+6.IOS增加播放-转发-录像三合一Demo；
+
+7.IOS增加基于ReplayKit录屏推送demo；
+
+8.IOS推送和播放SDK增加V2接口。
+
+
 **视沃科技(大牛直播SDK)2018-03-05 release note**
 
 1.[windows播放端]支持播放过程中，rtsp/rtmp或本地flv文件实时切换；
