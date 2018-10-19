@@ -4,7 +4,7 @@ Currently, it has already covered Windows/android/iOS platform with millisecond 
 
 ***For commercial support, please contact 89030985@qq.com.***
 
-**Windows publisher/Android publisher/iOS publisher**
+**Windows/Android/iOS RTMP Publisher**
 
 - [x] Audio encoding: AAC;
 - [x] Video encoding: H.264;
@@ -26,7 +26,7 @@ Currently, it has already covered Windows/android/iOS platform with millisecond 
 - [x] H.264 interface after encoding;
 - [x] Could callback encoded H.264/AAC data.
 
-**windows player/android player/iOS player**
+**Windows/Android/iOS RTMP/RTSP Player**
 
 - [x] Audio decoding: AAC/PCMA/PCMU/Speex;
 - [x] Video decoding: H.264/H.265(hevc);
