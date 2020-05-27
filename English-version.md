@@ -1,6 +1,6 @@
-SmarterStreaming, which is an excellent cross-platform Live Streaming publisher/playback SDK, based on RTMP/RTSP protocol, developed by daniulive.
+“DaniuLive SDK” of ShiWo Technology, with many years experience working in real-time cross-platform RTMP/RTSP pusher, RTMP/RTSP live stream playback( support RTSP/RTMP H.265 ), RTMP overall encryption/decryption solution(AES/SM4), RTSP/RTMP stream relay to RTMP server, pusher/player side recorder SDK, H264 expanded SEI sender/receiver SDK, and 1-to-1 video solution.
 
-Currently, it has already covered Windows/android/iOS platform with millisecond latency and great scalability.
+DaniuLive SDK delivers easy to embed Real-Time Engagement APIs for mobile and desktop applications, our experience is available in our SDK and expert support, and trusted by various tech companies with outstanding quality and availability, extreme low-latency and performance, with industry leading cross-platform multimedia SDK(including Windows/Android/iOS platform).
 
 ***For commercial support, please contact 89030985@qq.com.***
 
