@@ -8,7 +8,7 @@ Build complete real-time media pipelines—from capture and publishing to playba
 
 ## Overview
 
-SmartMediaKit, also known in China as Daniu Live SDK (大牛直播SDK), is a modular real-time audio and video SDK suite developed continuously since 2015. It is designed for teams that need stable, low-latency media capabilities embedded directly into their applications, devices, edge gateways, or private infrastructure.
+SmartMediaKit, also known in China as DaniuLive SDK (大牛直播SDK), is a modular real-time audio and video SDK suite developed continuously since 2015. It is designed for teams that need stable, low-latency media capabilities embedded directly into their applications, devices, edge gateways, or private infrastructure.
 
 The SDK covers the core stages of an industry video workflow: media capture, encoding, publishing, playback, recording, stream forwarding, GB28181 device access, lightweight RTSP delivery, and application-level media extensions.
 
